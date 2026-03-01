@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+motor
+python-dotenv
+pydantic
+pydantic[email]
+pydantic-settings
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+
+# AI & OpenCV Stack
+easyocr
+opencv-python-headless
+deepface
+tf-keras
+mediapipe>=0.10.11
+numpy
+scikit-learn

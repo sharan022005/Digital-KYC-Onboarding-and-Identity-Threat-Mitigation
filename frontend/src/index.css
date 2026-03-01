@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0B3D91;
+  --color-background: #0A192F;
+  --color-accent: #00C2FF;
+  --color-success: #00C853;
+  --color-warning: #FF9800;
+  --color-danger: #FF3B3B;
+  --color-text-main: #E6F1FF;
+
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl shadow-lg transition-all duration-300;
+  }
+  
+  .glass-card:hover {
+    @apply border-accent shadow-accent/20 shadow-[0_0_15px_rgba(0,194,255,0.2)];
+  }
+
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/80 text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 hover:shadow-[0_0_15px_rgba(11,61,145,0.5)];
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border border-accent text-accent hover:bg-accent/10 font-medium py-3 px-6 rounded-xl transition-all duration-300;
+  }
+}
